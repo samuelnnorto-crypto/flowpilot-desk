@@ -1,0 +1,118 @@
+.desk {
+  display: grid;
+  grid-template-columns: 24% 1fr 27%;
+  gap: 18px;
+  align-items: start;
+}
+.desk > * {
+  min-width: 0;
+}
+header {
+  background: #122139;
+  color: white;
+}
+header button:not(.main) {
+  color: #17263d;
+}
+h1 {
+  margin-top: 7px;
+}
+.desk .pad {
+  padding: 21px;
+}
+#list {
+  max-height: 590px;
+  overflow: auto;
+}
+#list button {
+  display: grid;
+  justify-content: stretch;
+  text-align: left;
+  width: 100%;
+  border-radius: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding: 17px 21px;
+  gap: 7px;
+}
+#list strong {
+  font-size: 14px;
+}
+#list small {
+  font-size: 12px;
+  font-weight: 450;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#list .chosen {
+  background: var(--tint);
+  box-shadow: inset 4px 0 var(--accent);
+}
+.question,
+.citation {
+  padding: 18px;
+  border-radius: 10px;
+  background: var(--bg);
+  line-height: 1.68;
+  white-space: pre-wrap;
+}
+.question {
+  font-size: 16px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 9px;
+}
+.citation {
+  background: #edf6f5;
+  color: #154d4c;
+  font-size: 13px;
+}
+.citation p {
+  margin-top: 7px;
+}
+#policy {
+  min-width: 0;
+  width: 100%;
+  font-size: 12px;
+}
+.event {
+  font-size: 13px;
+  border-left: 2px solid var(--accent);
+  padding-left: 12px;
+}
+textarea {
+  padding: 17px;
+}
+#counts .chip {
+  padding: 8px 13px;
+}
+#filter {
+  max-width: 58%;
+  padding: 6px;
+}
+@media (max-width: 1000px) {
+  .desk {
+    grid-template-columns: 32% 1fr;
+  }
+  #evidence {
+    grid-column: 1/-1;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 670px) {
+  .desk,
+  #evidence {
+    grid-template-columns: 1fr;
+  }
+  #list {
+    display: flex;
+    overflow: auto;
+  }
+  #list button {
+    min-width: 218px;
+    max-width: 70vw;
+  }
+  .desk .pad {
+    padding: 15px;
+  }
+}
